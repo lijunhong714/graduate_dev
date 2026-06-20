@@ -1,0 +1,33 @@
+tyut:
+  server:
+    port: 8080
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    host: mysql
+    port: 3306
+    database: family_doctor
+    username: root
+    password: 123
+  alioss:
+    endpoint: oss-cn-beijing.aliyuncs.com
+    access-key-id: ${OSS_ACCESS_KEY_ID}
+    access-key-secret: ${OSS_ACCESS_KEY_SECRET}
+    bucket-name: dev-ljh
+  redis:
+    host: redis
+    port: 6379
+  ollama:
+    base-url: http://ollama:11434
+    model-name: triage-model:latest
+    connect-timeout: 30
+    timeout: 60s
+    temperature: 0.1
+  deepseek:
+    # DeepSeek API 基础地址（可选，有默认值）
+    base-url: https://api.deepseek.com
+    # 使用的模型名称（可选，有默认值）
+    model-name: deepseek-chat
+    # 温度参数（可选，有默认值）
+    temperature: 0.7
+    # DeepSeek API Key（必须配置）
+    api-key: ${DEEPSEEK_API_KEY}
