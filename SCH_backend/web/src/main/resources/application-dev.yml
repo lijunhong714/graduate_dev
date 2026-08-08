@@ -26,7 +26,7 @@ tyut:
     # DeepSeek API 基础地址（可选，有默认值）
     base-url: https://api.deepseek.com
     # 使用的模型名称（可选，有默认值）
-    model-name: deepseek-chat
+    model-name: deepseek-v4-flash
     # 温度参数（可选，有默认值）
     temperature: 0.7
     # DeepSeek API Key（必须配置）
